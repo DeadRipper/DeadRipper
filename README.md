@@ -15,7 +15,7 @@
 
 #### Stack
 
-C# · .NET 10 · ASP.NET Core · EF Core · SQL Server · Oracle PL/SQL · RabbitMQ · Redis · Azure (Container Apps, Functions, Key Vault, Service Bus) · Docker · GitHub Actions · xUnit / NUnit
+C# · .NET 10 · .NET 11 · ASP.NET Core · EF Core · SQL Server · Oracle PL/SQL · RabbitMQ · Redis · Azure (Container Apps, Functions, Key Vault, Service Bus) · Docker · GitHub Actions · xUnit / NUnit
 
 #### Contact
 
