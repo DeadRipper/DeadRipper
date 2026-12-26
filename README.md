@@ -9,7 +9,7 @@
 | Project | What it shows |
 |---|---|
 | [**PaymentsApiAzure**](https://github.com/DeadRipper/PaymentsApiAzure) | Payments API on .NET 10, deployed to Azure Container Apps: idempotency, transactional outbox, Entra ID, Key Vault + managed identity, Bicep, OIDC deploys |
-| [**RoomBookingSystem**](https://github.com/DeadRipper/RoomBookingSystem) | .NET 10 Web API: JWT auth for users and admins, EF Core + SQL Server, PBKDF2 hashing, unit tests |
+| [**RoomBookingSystem**](https://github.com/DeadRipper/RoomBookingSystem) | .NET 11 Web API: JWT auth for users and admins, EF Core + SQL Server, PBKDF2 hashing, unit tests |
 | [**AzureTaskManagerApi**](https://github.com/DeadRipper/AzureTaskManagerApi) | Azure Functions (isolated worker), deployed by GitHub Actions with tests in the pipeline |
 | [**ClaudeApiDemo**](https://github.com/DeadRipper/ClaudeApiDemo) | ASP.NET Core API on the Anthropic Claude API: chat, summarisation, classification |
 
